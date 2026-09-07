@@ -42,7 +42,7 @@ Welcome to the Seppuku wiki!
 
 9. How do I download older versions of Seppuku?
 
-> [Github Releases](https://github.com/seppukudevelopment/seppuku/releases/), or on our [website](https://seppuku.pw).
+> [Github Releases](https://github.com/seppukudevelopment/seppuku/releases/), or on our [website](https://seppukudevelopment.github.io).
 
 10. How do I set the scale of the HudEditor?
 
